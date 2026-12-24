@@ -1,6 +1,5 @@
 # Lab 11 Git : Containerisation d'une application Spring Boot avec Docker
 
-Dépôt : `https://github.com/lahsainiyassine/lab11-git`
 
 Application Spring Boot (`HelloController` exposant `/hello` et `/greet` avec `${GREETING:Bonjour}`), packagée en JAR exécutable et containerisée via un `Dockerfile` multi-stage (`maven:3.9-eclipse-temurin-17` → `eclipse-temurin:17-jre-alpine`) et `.dockerignore`.
 
