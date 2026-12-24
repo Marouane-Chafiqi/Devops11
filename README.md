@@ -14,11 +14,6 @@ docker build -t spring-boot-demo:2.0 .
 
 ## Captures d'écran d'exécution
 
-### 1. Build JAR et tests d'intégration (`mvnw clean package`)
-![Build JAR et tests d'intégration (`mvnw clean package`)](screenshots/01-maven-package-et-tests.png)
-
-### 2. Appels HTTP live `/hello` et `/greet` avec variable `GREETING`
-![Appels HTTP live `/hello` et `/greet` avec variable `GREETING`](screenshots/02-endpoints-hello-et-greet-live.png)
-
-### 3. `Dockerfile` multi-stage optimisé et `.dockerignore`
-![`Dockerfile` multi-stage optimisé et `.dockerignore`](screenshots/03-dockerfile-multistage.png)
+<img width="983" height="399" alt="01-maven-package-et-tests" src="https://github.com/user-attachments/assets/fe78574b-3769-45cc-9375-487d4ab7327d" />
+<img width="983" height="399" alt="03-dockerfile-multistage" src="https://github.com/user-attachments/assets/88f19200-4a4f-4079-8dea-cd87c1ea183c" />
+<img width="1280" height="800" alt="02-endpoints-hello-et-greet-live" src="https://github.com/user-attachments/assets/3bd2643d-8f75-401f-8089-c57d0fc9c281" />
